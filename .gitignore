@@ -14,5 +14,5 @@ dist/
 
 # IDE
 .vscode/
-
+results/
 models/
