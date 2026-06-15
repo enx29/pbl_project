@@ -66,11 +66,15 @@ npm run dev
 
 ## 📸 Modules
 
-* Login & Registration
+* Home Page
+  <img width="1586" height="714" alt="image" src="https://github.com/user-attachments/assets/209f6bf9-fc3e-4e49-80a6-541b064b4212" />
 * AI Therapy Chat
+  <img width="1830" height="673" alt="image" src="https://github.com/user-attachments/assets/cdab2d45-a422-4e8b-9c06-600a17ed89fe" />
 * Emotion Analytics Dashboard
+  <img width="1834" height="829" alt="image" src="https://github.com/user-attachments/assets/eb9b4d38-be7e-41f1-bbdd-258a126ace99" />
 * Meditation Zone
-* Conversation History
+  <img width="1828" height="813" alt="image" src="https://github.com/user-attachments/assets/76d73786-19da-4009-9774-7d63bb847b59" />
+
 
 ## 🔮 Future Improvements
 
